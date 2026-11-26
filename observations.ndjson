@@ -1,0 +1,18 @@
+{"seq": 1, "device": "G1", "kind": "boot", "at": 0, "slot": "A", "image": "rel1", "boot_id": "gA1"}
+{"seq": 2, "device": "G2", "kind": "boot", "at": 0, "slot": "A", "image": "rel2", "boot_id": "gA2"}
+{"seq": 3, "device": "S1", "kind": "buffer", "at": 4, "source_epoch": 8, "first": 75, "last": 88, "format": "r1"}
+{"seq": 4, "device": "S3", "kind": "buffer", "at": 10, "source_epoch": 11, "first": 30, "last": 38, "format": "r2"}
+{"seq": 5, "device": "G2", "kind": "observation", "at": 11, "boot_id": "gA2", "node": "S3", "source_epoch": 11, "first": 30, "last": 34, "fmt": "r2", "refs": [4]}
+{"seq": 6, "device": "desk", "kind": "deploy", "at": 14, "target": {"G1": "rel2", "G2": "rel3"}, "change": "F-13"}
+{"seq": 7, "device": "G1", "kind": "transport", "at": 18, "token": "copy-1", "node": "S1", "first": 75, "last": 88, "refs": [3]}
+{"seq": 8, "device": "G1", "kind": "boot", "at": 24, "slot": "B", "image": "rel2", "boot_id": "gB1", "refs": [6]}
+{"seq": 9, "device": "G1", "kind": "hello", "at": 25, "boot_id": "gB1", "refs": [8]}
+{"seq": 10, "device": "G1", "kind": "observation", "at": 29, "boot_id": "gB1", "node": "S1", "source_epoch": 8, "first": 75, "last": 83, "fmt": "r1", "refs": [3, 8]}
+{"seq": 11, "device": "G1", "kind": "observation", "at": 32, "boot_id": "gB1", "node": "S3", "source_epoch": 11, "first": 35, "last": 38, "fmt": "r2", "refs": [4, 8]}
+{"seq": 12, "device": "desk", "kind": "cited", "at": 34, "node": "S3", "source_epoch": 11, "first": 37, "last": 38, "gateway": "G1", "refs": [11]}
+{"seq": 13, "device": "G2", "kind": "copy_receipt", "at": 36, "node": "S3", "source_epoch": 11, "first": 35, "last": 37, "fmt": "r2", "refs": [11, 12]}
+{"seq": 14, "device": "G1", "kind": "reboot", "at": 39, "cause": "power"}
+{"seq": 15, "device": "G1", "kind": "boot", "at": 42, "slot": "B", "image": "rel2", "boot_id": "gB2", "refs": [14]}
+{"seq": 16, "device": "G1", "kind": "hello", "at": 43, "boot_id": "gB1", "arrived": 44, "refs": [8, 15]}
+{"seq": 17, "device": "G2", "kind": "copy_receipt", "at": 46, "node": "S3", "source_epoch": 11, "first": 38, "last": 38, "fmt": "r2", "refs": [12, 13]}
+{"seq": 18, "device": "G1", "kind": "observation", "at": 47, "boot_id": "gB2", "node": "S1", "source_epoch": 8, "first": 84, "last": 88, "fmt": "r1", "refs": [3, 15]}

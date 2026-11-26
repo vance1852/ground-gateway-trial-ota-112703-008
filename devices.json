@@ -1,0 +1,34 @@
+{
+  "G1": {
+    "slots": [
+      "A",
+      "B"
+    ],
+    "zones": [
+      "north",
+      "shared"
+    ]
+  },
+  "G2": {
+    "slots": [
+      "A",
+      "B"
+    ],
+    "zones": [
+      "south",
+      "shared"
+    ]
+  },
+  "S1": {
+    "zone": "north"
+  },
+  "S2": {
+    "zone": "south"
+  },
+  "S3": {
+    "zone": "shared"
+  },
+  "desk": {
+    "type": "release"
+  }
+}

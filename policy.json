@@ -1,0 +1,60 @@
+{
+  "zone_min_live": {
+    "north": 1,
+    "south": 1,
+    "shared": 1
+  },
+  "fresh_for_s": 90,
+  "firmwares": {
+    "rel1": {
+      "wire": [
+        1
+      ],
+      "read": [
+        "r1"
+      ],
+      "write": [
+        "r1"
+      ]
+    },
+    "rel2": {
+      "wire": [
+        1,
+        2
+      ],
+      "read": [
+        "r1",
+        "r2"
+      ],
+      "write": [
+        "r1",
+        "r2"
+      ]
+    },
+    "rel3": {
+      "wire": [
+        2
+      ],
+      "read": [
+        "r2"
+      ],
+      "write": [
+        "r2"
+      ]
+    }
+  },
+  "nodes": {
+    "S1": {
+      "wire": 1,
+      "encoding": "r1"
+    },
+    "S2": {
+      "wire": 1,
+      "encoding": "r1"
+    },
+    "S3": {
+      "wire": 2,
+      "encoding": "r2"
+    }
+  }
+}
