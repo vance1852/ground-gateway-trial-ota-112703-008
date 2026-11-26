@@ -16,3 +16,4 @@
 {"seq": 16, "device": "G1", "kind": "hello", "at": 43, "boot_id": "gB1", "arrived": 44, "refs": [8, 15]}
 {"seq": 17, "device": "G2", "kind": "copy_receipt", "at": 46, "node": "S3", "source_epoch": 11, "first": 38, "last": 38, "fmt": "r2", "refs": [12, 13]}
 {"seq": 18, "device": "G1", "kind": "observation", "at": 47, "boot_id": "gB2", "node": "S1", "source_epoch": 8, "first": 84, "last": 88, "fmt": "r1", "refs": [3, 15]}
+{"seq": 19, "device": "G1", "kind": "observation", "at": 48, "boot_id": "gB2", "node": "S1", "source_epoch": 8, "first": 75, "last": 88, "fmt": "r1", "refs": [3, 15, 18]}
